@@ -1,0 +1,30 @@
+[package]
+name = "rgbbus"
+version = "0.1.0"
+edition = "2021"
+description = "RGBus — терминальный пульт для BLE RGB-лент (SurpLife/Zengge, MagicLantern/MELK, LED LAMP/LEDDMX-03)"
+license = "MIT"
+repository = "https://github.com/AidDeath/RGBus"
+readme = "README.md"
+
+[lib]
+name = "rgbbus"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rgbbus"
+path = "src/main.rs"
+
+[[bin]]
+name = "bletest"
+path = "src/bin/bletest.rs"
+
+[dependencies]
+anyhow = "1"
+btleplug = "0.11"
+crossterm = "0.28"
+futures = "0.3"
+ratatui = "0.29"
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+uuid = "1"

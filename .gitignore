@@ -1,0 +1,12 @@
+# Сборка Rust
+/target/
+*.exe
+*.pdb
+
+# Локальные заметки (не для публикации)
+notes.md
+run.cmd
+
+# Python
+__pycache__/
+*.pyc
